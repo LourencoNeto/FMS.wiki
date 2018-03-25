@@ -16,3 +16,4 @@ SelectBox
         SelectBox.handle.event            Responsável pelo comportamento da caixa de seleção em frente a algum tipo de 
                                           evento.
         SelectBox.get_text                Retorna o texto escrito na caixa de seleção.
+        SelectBox.get_selection           Retorna se a caixa esta selecionada.
