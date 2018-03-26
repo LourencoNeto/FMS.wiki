@@ -17,3 +17,13 @@ SelectBox
                                           evento.
         SelectBox.get_text                Retorna o texto escrito na caixa de seleção.
         SelectBox.get_selection           Retorna se a caixa esta selecionada.
+
+Game
+  Objeto que cria o campo aonde os times irão jogar, além de conter informações sobre posição da bola e placar
+       Game.rolling_game                  Responsável pela alteração do tempo de jogo e escolha de eventos dos 22 
+                                          jogadores a cada minuto.
+       Game.handle_event_choice           Responsável por executar o evento escolhido para cada jogador em campo.
+
+Player
+   Objeto que representa cada jogador, contendo suas estatísticas, posição em campo e no time, por exemplo.
+       Player.event_choice               Retorna o evento escolhido para ser executado pelo jogador.
